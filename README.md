@@ -1,1 +1,7 @@
 # oficina-reconhecimento-facial-node.js
+
+Password Supabase: 777thegoat_777
+
+API KEYS: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imppa2tzdmRjb2V5ZmRrb3pqYW9hIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzY0MTY4NDYsImV4cCI6MjA5MTk5Mjg0Nn0.2EHoVRa27l9Ty_wJY3jDufl8kL_0Pry_BdAr39BxGbA
+
+API URL: https://jikksvdcoeyfdkozjaoa.supabase.co
